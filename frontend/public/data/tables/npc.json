@@ -1,0 +1,594 @@
+{
+  "formatVersion": 1,
+  "id": "npc",
+  "meta": {
+    "source": "VrzzN",
+    "page": "4-5",
+    "title": "Gerador de NPC D66",
+    "author": "Wyrdlands"
+  },
+  "tables": {
+    "modifier": {
+      "dice": "d66",
+      "entries": [
+        {
+          "min": 11,
+          "max": 12,
+          "text": "Misterioso"
+        },
+        {
+          "min": 13,
+          "max": 14,
+          "text": "Arrogante"
+        },
+        {
+          "min": 15,
+          "max": 16,
+          "text": "Medroso"
+        },
+        {
+          "min": 21,
+          "max": 22,
+          "text": "Sarcástico"
+        },
+        {
+          "min": 23,
+          "max": 24,
+          "text": "Sábio"
+        },
+        {
+          "min": 25,
+          "max": 26,
+          "text": "Violento"
+        },
+        {
+          "min": 31,
+          "max": 32,
+          "text": "Manipulador"
+        },
+        {
+          "min": 33,
+          "max": 34,
+          "text": "Eufórico"
+        },
+        {
+          "min": 35,
+          "max": 36,
+          "text": "Doente"
+        },
+        {
+          "min": 41,
+          "max": 42,
+          "text": "Sombrio"
+        },
+        {
+          "min": 43,
+          "max": 44,
+          "text": "Fanático"
+        },
+        {
+          "min": 45,
+          "max": 46,
+          "text": "Culpado"
+        },
+        {
+          "min": 51,
+          "max": 52,
+          "text": "Ambicioso"
+        },
+        {
+          "min": 53,
+          "max": 54,
+          "text": "Paranóico"
+        },
+        {
+          "min": 55,
+          "max": 56,
+          "text": "Carismático"
+        },
+        {
+          "min": 61,
+          "max": 62,
+          "text": "Corrupto"
+        },
+        {
+          "min": 63,
+          "max": 64,
+          "text": "Vingativo"
+        },
+        {
+          "min": 65,
+          "max": 66,
+          "text": "Confuso"
+        }
+      ],
+      "title": "Modificador",
+      "page": 4
+    },
+    "role": {
+      "dice": "d66",
+      "entries": [
+        {
+          "min": 11,
+          "max": 12,
+          "text": "Comerciante"
+        },
+        {
+          "min": 13,
+          "max": 14,
+          "text": "Combatente"
+        },
+        {
+          "min": 15,
+          "max": 16,
+          "text": "Especialista"
+        },
+        {
+          "min": 21,
+          "max": 22,
+          "text": "Ladrão"
+        },
+        {
+          "min": 23,
+          "max": 24,
+          "text": "Nobre"
+        },
+        {
+          "min": 25,
+          "max": 26,
+          "text": "Curandeiro"
+        },
+        {
+          "min": 31,
+          "max": 32,
+          "text": "Caçador"
+        },
+        {
+          "min": 33,
+          "max": 34,
+          "text": "Artista"
+        },
+        {
+          "min": 35,
+          "max": 36,
+          "text": "Seguidor"
+        },
+        {
+          "min": 41,
+          "max": 42,
+          "text": "Capitão"
+        },
+        {
+          "min": 43,
+          "max": 44,
+          "text": "Comunicador"
+        },
+        {
+          "min": 45,
+          "max": 46,
+          "text": "Explorador"
+        },
+        {
+          "min": 51,
+          "max": 52,
+          "text": "Líder"
+        },
+        {
+          "min": 53,
+          "max": 54,
+          "text": "Inventor"
+        },
+        {
+          "min": 55,
+          "max": 56,
+          "text": "Trabalhador"
+        },
+        {
+          "min": 61,
+          "max": 62,
+          "text": "Ermitão"
+        },
+        {
+          "min": 63,
+          "max": 64,
+          "text": "Mensageiro"
+        },
+        {
+          "min": 65,
+          "max": 66,
+          "text": "Guardião"
+        }
+      ],
+      "title": "Papel",
+      "page": 4
+    },
+    "intent": {
+      "dice": "d66",
+      "entries": [
+        {
+          "min": 11,
+          "max": 12,
+          "text": "Proteger"
+        },
+        {
+          "min": 13,
+          "max": 14,
+          "text": "Observar"
+        },
+        {
+          "min": 15,
+          "max": 16,
+          "text": "Descobrir"
+        },
+        {
+          "min": 21,
+          "max": 22,
+          "text": "Roubar"
+        },
+        {
+          "min": 23,
+          "max": 24,
+          "text": "Explorar"
+        },
+        {
+          "min": 25,
+          "max": 26,
+          "text": "Esconder"
+        },
+        {
+          "min": 31,
+          "max": 32,
+          "text": "Manipular"
+        },
+        {
+          "min": 33,
+          "max": 34,
+          "text": "Buscar"
+        },
+        {
+          "min": 35,
+          "max": 36,
+          "text": "Ajudar"
+        },
+        {
+          "min": 41,
+          "max": 42,
+          "text": "Controlar"
+        },
+        {
+          "min": 43,
+          "max": 44,
+          "text": "Salvar"
+        },
+        {
+          "min": 45,
+          "max": 46,
+          "text": "Negociar"
+        },
+        {
+          "min": 51,
+          "max": 52,
+          "text": "Fugir"
+        },
+        {
+          "min": 53,
+          "max": 54,
+          "text": "Guiar"
+        },
+        {
+          "min": 55,
+          "max": 56,
+          "text": "Destruir"
+        },
+        {
+          "min": 61,
+          "max": 62,
+          "text": "Criar"
+        },
+        {
+          "min": 63,
+          "max": 64,
+          "text": "Vingar"
+        },
+        {
+          "min": 65,
+          "max": 66,
+          "text": "Unir"
+        }
+      ],
+      "title": "Intenção (Verbo)",
+      "page": 4
+    },
+    "desire": {
+      "dice": "d66",
+      "entries": [
+        {
+          "min": 11,
+          "max": 12,
+          "text": "Segredo"
+        },
+        {
+          "min": 13,
+          "max": 14,
+          "text": "Objeto raro"
+        },
+        {
+          "min": 15,
+          "max": 16,
+          "text": "Glória"
+        },
+        {
+          "min": 21,
+          "max": 22,
+          "text": "Riqueza"
+        },
+        {
+          "min": 23,
+          "max": 24,
+          "text": "Poder"
+        },
+        {
+          "min": 25,
+          "max": 26,
+          "text": "Sabedoria"
+        },
+        {
+          "min": 31,
+          "max": 32,
+          "text": "Conhecimento"
+        },
+        {
+          "min": 33,
+          "max": 34,
+          "text": "Liberdade"
+        },
+        {
+          "min": 35,
+          "max": 36,
+          "text": "Família"
+        },
+        {
+          "min": 41,
+          "max": 42,
+          "text": "Convicção"
+        },
+        {
+          "min": 43,
+          "max": 44,
+          "text": "Lugar"
+        },
+        {
+          "min": 45,
+          "max": 46,
+          "text": "Destino"
+        },
+        {
+          "min": 51,
+          "max": 52,
+          "text": "Energia / Força"
+        },
+        {
+          "min": 53,
+          "max": 54,
+          "text": "Amor"
+        },
+        {
+          "min": 55,
+          "max": 56,
+          "text": "Justiça"
+        },
+        {
+          "min": 61,
+          "max": 62,
+          "text": "Tradição"
+        },
+        {
+          "min": 63,
+          "max": 64,
+          "text": "Força maior"
+        },
+        {
+          "min": 65,
+          "max": 66,
+          "text": "Sobrevivência"
+        }
+      ],
+      "title": "Desejo / Objetivo",
+      "page": 5
+    },
+    "reaction": {
+      "dice": "d66",
+      "entries": [
+        {
+          "min": 11,
+          "max": 12,
+          "text": "Hostil"
+        },
+        {
+          "min": 13,
+          "max": 14,
+          "text": "Desconfiado"
+        },
+        {
+          "min": 15,
+          "max": 16,
+          "text": "Neutro"
+        },
+        {
+          "min": 21,
+          "max": 22,
+          "text": "Amigável"
+        },
+        {
+          "min": 23,
+          "max": 24,
+          "text": "Curioso"
+        },
+        {
+          "min": 25,
+          "max": 26,
+          "text": "Medroso"
+        },
+        {
+          "min": 31,
+          "max": 32,
+          "text": "Observador"
+        },
+        {
+          "min": 33,
+          "max": 34,
+          "text": "Submisso"
+        },
+        {
+          "min": 35,
+          "max": 36,
+          "text": "Ofendido"
+        },
+        {
+          "min": 41,
+          "max": 42,
+          "text": "Cordial"
+        },
+        {
+          "min": 43,
+          "max": 44,
+          "text": "Cauteloso"
+        },
+        {
+          "min": 45,
+          "max": 46,
+          "text": "Sedutor"
+        },
+        {
+          "min": 51,
+          "max": 52,
+          "text": "Frio"
+        },
+        {
+          "min": 53,
+          "max": 54,
+          "text": "Impaciente"
+        },
+        {
+          "min": 55,
+          "max": 56,
+          "text": "Protetor"
+        },
+        {
+          "min": 61,
+          "max": 62,
+          "text": "Agressivo"
+        },
+        {
+          "min": 63,
+          "max": 64,
+          "text": "Solícito"
+        },
+        {
+          "min": 65,
+          "max": 66,
+          "text": "Seco"
+        }
+      ],
+      "title": "Reação Inicial",
+      "page": 5
+    },
+    "mood": {
+      "dice": "d66",
+      "entries": [
+        {
+          "min": 11,
+          "max": 12,
+          "text": "Zangado e inquieto"
+        },
+        {
+          "min": 13,
+          "max": 14,
+          "text": "Tranquilo e calmo"
+        },
+        {
+          "min": 15,
+          "max": 16,
+          "text": "Arisco e desconfiado"
+        },
+        {
+          "min": 21,
+          "max": 22,
+          "text": "Animado e falante"
+        },
+        {
+          "min": 23,
+          "max": 24,
+          "text": "Agressivo e impulsivo"
+        },
+        {
+          "min": 25,
+          "max": 26,
+          "text": "Triste e cabisbaixo"
+        },
+        {
+          "min": 31,
+          "max": 32,
+          "text": "Irônico e sarcástico"
+        },
+        {
+          "min": 33,
+          "max": 34,
+          "text": "Entediado e indiferente"
+        },
+        {
+          "min": 35,
+          "max": 36,
+          "text": "Ansioso e agitado"
+        },
+        {
+          "min": 41,
+          "max": 42,
+          "text": "Misterioso e evasivo"
+        },
+        {
+          "min": 43,
+          "max": 44,
+          "text": "Malicioso e zombeteiro"
+        },
+        {
+          "min": 45,
+          "max": 46,
+          "text": "Apressado e nervoso"
+        },
+        {
+          "min": 51,
+          "max": 52,
+          "text": "Confiante e dominante"
+        },
+        {
+          "min": 53,
+          "max": 54,
+          "text": "Melancólico e calado"
+        },
+        {
+          "min": 55,
+          "max": 56,
+          "text": "Curioso e atento"
+        },
+        {
+          "min": 61,
+          "max": 62,
+          "text": "Sonhador e distraído"
+        },
+        {
+          "min": 63,
+          "max": 64,
+          "text": "Brincalhão e leve"
+        },
+        {
+          "min": 65,
+          "max": 66,
+          "text": "Inquieto e paranoico"
+        }
+      ],
+      "title": "Humor",
+      "page": 5
+    }
+  }
+}

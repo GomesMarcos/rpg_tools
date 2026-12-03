@@ -1,0 +1,23 @@
+{
+  "areas": {
+    "crypt": "crypt.d382d724b1a2.svg",
+    "dark_cave": "dark_cave.d4d6c66d9c6f.svg",
+    "dungeon": "dungeon.bfdfa9963d14.svg",
+    "light_cave": "light_cave.97ffd43e5134.svg",
+    "temple": "temple.e21102bfbbb7.svg"
+  },
+  "terrains": {
+    "desert": "desert.fc583df7ff09.svg",
+    "forest": "forest.dfc99ef3c61b.svg",
+    "hill": "hill.9084f9d9658f.svg",
+    "lake": "lake.781f78c6dfc4.svg",
+    "mountain": "mountain.55cee4a5b3f8.svg",
+    "ocean": "ocean.2ca428935111.svg",
+    "peaks": "peaks.729a3bdafbde.svg",
+    "plain": "plain.2eeb7139a39f.svg",
+    "plateau": "plateau.b76e23eeb825.svg",
+    "river": "river.bfe81a70dd10.svg",
+    "swamp": "swamp.4f3357247dfe.svg",
+    "volcano": "volcano.1632a1e7de0b.svg"
+  }
+}

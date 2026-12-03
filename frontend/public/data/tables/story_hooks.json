@@ -1,0 +1,204 @@
+{
+  "formatVersion": 1,
+  "id": "story_hooks",
+  "meta": {
+    "source": "VrzzN",
+    "page": 6,
+    "title": "Ganchos de história D66",
+    "author": "Wyrdlands"
+  },
+  "tables": {
+    "subject": {
+      "dice": "d66",
+      "entries": [
+        {
+          "min": 11,
+          "max": 12,
+          "text": "Um local esquecido"
+        },
+        {
+          "min": 13,
+          "max": 14,
+          "text": "Objeto incomum"
+        },
+        {
+          "min": 15,
+          "max": 16,
+          "text": "Um estranho visitante"
+        },
+        {
+          "min": 21,
+          "max": 22,
+          "text": "Uma figura desconhecida"
+        },
+        {
+          "min": 23,
+          "max": 24,
+          "text": "Um sinal distante"
+        },
+        {
+          "min": 25,
+          "max": 26,
+          "text": "Um som inexplicável"
+        },
+        {
+          "min": 31,
+          "max": 32,
+          "text": "Um símbolo desconhecido"
+        },
+        {
+          "min": 33,
+          "max": 34,
+          "text": "Objeto importante perdido"
+        },
+        {
+          "min": 35,
+          "max": 36,
+          "text": "Um animal incomum"
+        },
+        {
+          "min": 41,
+          "max": 42,
+          "text": "Estrutura escondida"
+        },
+        {
+          "min": 43,
+          "max": 44,
+          "text": "Um registro bloqueado"
+        },
+        {
+          "min": 45,
+          "max": 46,
+          "text": "Um grupo misterioso"
+        },
+        {
+          "min": 51,
+          "max": 52,
+          "text": "Uma identidade escondida"
+        },
+        {
+          "min": 53,
+          "max": 54,
+          "text": "Uma voz distante"
+        },
+        {
+          "min": 55,
+          "max": 56,
+          "text": "Mapa incompleto"
+        },
+        {
+          "min": 61,
+          "max": 62,
+          "text": "Um lugar isolado"
+        },
+        {
+          "min": 63,
+          "max": 64,
+          "text": "Um rastro recente"
+        },
+        {
+          "min": 65,
+          "max": 66,
+          "text": "Um reflexo estranho"
+        }
+      ],
+      "title": "Assunto"
+    },
+    "occurrence": {
+      "dice": "d66",
+      "entries": [
+        {
+          "min": 11,
+          "max": 12,
+          "text": "Apareceu do nada"
+        },
+        {
+          "min": 13,
+          "max": 14,
+          "text": "Desapareceu sem vestígios"
+        },
+        {
+          "min": 15,
+          "max": 16,
+          "text": "É evitado por todos"
+        },
+        {
+          "min": 21,
+          "max": 22,
+          "text": "Atrai sonhos estranhos"
+        },
+        {
+          "min": 23,
+          "max": 24,
+          "text": "Fala de forma incompreensível"
+        },
+        {
+          "min": 25,
+          "max": 26,
+          "text": "Está sempre em movimento"
+        },
+        {
+          "min": 31,
+          "max": 32,
+          "text": "Surge apenas à noite"
+        },
+        {
+          "min": 33,
+          "max": 34,
+          "text": "Reage à presença humana"
+        },
+        {
+          "min": 35,
+          "max": 36,
+          "text": "Nunca está no mesmo lugar"
+        },
+        {
+          "min": 41,
+          "max": 42,
+          "text": "Brilhou em um momento incomum"
+        },
+        {
+          "min": 43,
+          "max": 44,
+          "text": "Causa desconforto aos animais"
+        },
+        {
+          "min": 45,
+          "max": 46,
+          "text": "Foi escondido há muito tempo"
+        },
+        {
+          "min": 51,
+          "max": 52,
+          "text": "Revela imagens ao toque"
+        },
+        {
+          "min": 53,
+          "max": 54,
+          "text": "Ecoa vozes distantes"
+        },
+        {
+          "min": 55,
+          "max": 56,
+          "text": "Atrai pessoas incomuns"
+        },
+        {
+          "min": 61,
+          "max": 62,
+          "text": "Emite calor sem razão"
+        },
+        {
+          "min": 63,
+          "max": 64,
+          "text": "Imita sons conhecidos"
+        },
+        {
+          "min": 65,
+          "max": 66,
+          "text": "Está ligado a algo maior"
+        }
+      ],
+      "title": "Acontecimento"
+    }
+  }
+}

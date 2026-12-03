@@ -1,0 +1,125 @@
+{
+  "formatVersion": 1,
+  "id": "events",
+  "meta": {
+    "source": "VrzzN",
+    "page": 2,
+    "title": "Evento D66",
+    "author": "Wyrdlands"
+  },
+  "tables": {
+    "events": {
+      "dice": "d66",
+      "entries": [
+        {
+          "min": 11,
+          "max": 12,
+          "title": "Retorno Inesperado",
+          "text": "Algo ou alguém do passado volta à cena com impacto imediato."
+        },
+        {
+          "min": 13,
+          "max": 14,
+          "title": "Chegada Repentina",
+          "text": "Um novo personagem, grupo ou criatura aparece no local."
+        },
+        {
+          "min": 15,
+          "max": 16,
+          "title": "Mudança de Lado",
+          "text": "Um NPC ou facção muda drasticamente sua posição ou motivação."
+        },
+        {
+          "min": 21,
+          "max": 22,
+          "title": "Tudo a Favor",
+          "text": "As coisas fluem de forma surpreendentemente positiva para os protagonistas."
+        },
+        {
+          "min": 23,
+          "max": 24,
+          "title": "Ameaça Emergente",
+          "text": "Um novo perigo ou obstáculo surge de forma direta ou sutil."
+        },
+        {
+          "min": 25,
+          "max": 26,
+          "title": "Revelação Chocante",
+          "text": "Um segredo, traição ou verdade escondida vem à tona."
+        },
+        {
+          "min": 31,
+          "max": 32,
+          "title": "Obsessão Acelerada",
+          "text": "Um NPC ou entidade age de forma intensa e obsessiva."
+        },
+        {
+          "min": 33,
+          "max": 34,
+          "title": "Objeto Crucial",
+          "text": "Um item ou recurso ganha importância inesperada para a trama."
+        },
+        {
+          "min": 35,
+          "max": 36,
+          "title": "Conexão Oculta",
+          "text": "Descobre-se uma ligação significativa entre personagens, eventos ou locais."
+        },
+        {
+          "min": 41,
+          "max": 42,
+          "title": "Avanço Rápido",
+          "text": "A história salta no tempo ou evolui para a próxima grande cena."
+        },
+        {
+          "min": 43,
+          "max": 44,
+          "title": "Redirecionamento",
+          "text": "A trama principal muda de foco ou ganha nova direção."
+        },
+        {
+          "min": 45,
+          "max": 46,
+          "title": "Conflito Forçado",
+          "text": "Um confronto direto (verbal, físico ou emocional) se torna inevitável."
+        },
+        {
+          "min": 51,
+          "max": 52,
+          "title": "Fragmento de Visão",
+          "text": "Uma informação, pista ou visão guia os personagens a algo novo."
+        },
+        {
+          "min": 53,
+          "max": 54,
+          "title": "Nova Missão",
+          "text": "Um novo objetivo ou tarefa surge naturalmente da situação."
+        },
+        {
+          "min": 55,
+          "max": 56,
+          "title": "Local Relevante",
+          "text": "Um novo local se revela importante ou é introduzido na narrativa."
+        },
+        {
+          "min": 61,
+          "max": 62,
+          "title": "Cena Paralela",
+          "text": "A história se divide ou intercala com outro ponto de vista."
+        },
+        {
+          "min": 63,
+          "max": 64,
+          "title": "Encerramento Parcial",
+          "text": "Parte da trama se conclui ou chega a uma resolução temporária."
+        },
+        {
+          "min": 65,
+          "max": 66,
+          "title": "Ação Determinante",
+          "text": "Algo acontece que muda o rumo da narrativa a partir de agora."
+        }
+      ]
+    }
+  }
+}

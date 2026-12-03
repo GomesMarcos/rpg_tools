@@ -1,0 +1,197 @@
+{
+  "formatVersion": 1,
+  "id": "weather",
+  "meta": {
+    "source": "VrzzN",
+    "page": 7,
+    "title": "Gerador de clima D66",
+    "author": "Wyrdlands"
+  },
+  "tables": {
+    "weather": {
+      "dice": "d66",
+      "entries": [
+        {
+          "min": 11,
+          "max": 11,
+          "text": "Céu carregado e opressivo"
+        },
+        {
+          "min": 12,
+          "max": 12,
+          "text": "Neblina rasteira cobre tudo"
+        },
+        {
+          "min": 13,
+          "max": 13,
+          "text": "Calor sufocante e seco"
+        },
+        {
+          "min": 14,
+          "max": 14,
+          "text": "Vento gelado assobiando"
+        },
+        {
+          "min": 15,
+          "max": 15,
+          "text": "Garoa persistente e fria"
+        },
+        {
+          "min": 16,
+          "max": 16,
+          "text": "Ar parado e pesado"
+        },
+        {
+          "min": 21,
+          "max": 21,
+          "text": "Chuva fina e constante"
+        },
+        {
+          "min": 22,
+          "max": 22,
+          "text": "Noite mais escura que o comum"
+        },
+        {
+          "min": 23,
+          "max": 23,
+          "text": "Cheiro estranho no ar"
+        },
+        {
+          "min": 24,
+          "max": 24,
+          "text": "Céu estrelado e silencioso"
+        },
+        {
+          "min": 25,
+          "max": 25,
+          "text": "Tempestade distante ecoando"
+        },
+        {
+          "min": 26,
+          "max": 26,
+          "text": "Céu limpo com brilho incomum"
+        },
+        {
+          "min": 31,
+          "max": 31,
+          "text": "Vento quente e irregular"
+        },
+        {
+          "min": 32,
+          "max": 32,
+          "text": "Nuvens se movem de forma estranha"
+        },
+        {
+          "min": 33,
+          "max": 33,
+          "text": "Barulhos distantes e sem fonte"
+        },
+        {
+          "min": 34,
+          "max": 34,
+          "text": "Neve silenciosa e densa"
+        },
+        {
+          "min": 35,
+          "max": 35,
+          "text": "Umidade grudando na pele"
+        },
+        {
+          "min": 36,
+          "max": 36,
+          "text": "Clarão súbito no horizonte"
+        },
+        {
+          "min": 41,
+          "max": 41,
+          "text": "Pó fino no ar"
+        },
+        {
+          "min": 42,
+          "max": 42,
+          "text": "Animais silenciosos e ausentes"
+        },
+        {
+          "min": 43,
+          "max": 43,
+          "text": "Calor abafado vindo da terra"
+        },
+        {
+          "min": 44,
+          "max": 44,
+          "text": "Raios cortam o céu em silêncio"
+        },
+        {
+          "min": 45,
+          "max": 45,
+          "text": "O céu parece errado"
+        },
+        {
+          "min": 46,
+          "max": 46,
+          "text": "Bruma incomum surge do chão"
+        },
+        {
+          "min": 51,
+          "max": 51,
+          "text": "Vento gira em círculos breves"
+        },
+        {
+          "min": 52,
+          "max": 52,
+          "text": "Sons distantes levados pelo vento"
+        },
+        {
+          "min": 53,
+          "max": 53,
+          "text": "Chão úmido sem ter chovido"
+        },
+        {
+          "min": 54,
+          "max": 54,
+          "text": "Frio cortante repentino"
+        },
+        {
+          "min": 55,
+          "max": 55,
+          "text": "Céu sem nuvens, mas escuro"
+        },
+        {
+          "min": 56,
+          "max": 56,
+          "text": "O ar vibra levemente"
+        },
+        {
+          "min": 61,
+          "max": 61,
+          "text": "Odores doces e desconhecidos"
+        },
+        {
+          "min": 62,
+          "max": 62,
+          "text": "Gotas caem sem nuvens visíveis"
+        },
+        {
+          "min": 63,
+          "max": 63,
+          "text": "Cor incomum no céu"
+        },
+        {
+          "min": 64,
+          "max": 64,
+          "text": "Poeira cobrindo tudo ao redor"
+        },
+        {
+          "min": 65,
+          "max": 65,
+          "text": "Flashes de luz sem som"
+        },
+        {
+          "min": 66,
+          "max": 66,
+          "text": "Sombra parece se mover sozinha"
+        }
+      ]
+    }
+  }
+}

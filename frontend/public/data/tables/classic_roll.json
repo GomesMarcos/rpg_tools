@@ -1,0 +1,110 @@
+{
+  "formatVersion": 1,
+  "id": "classic_roll",
+  "meta": {
+    "source": "Classic Roll",
+    "page": "9-10",
+    "title": "Tabelas de criação de personagem",
+    "author": "Wyrdlands"
+  },
+  "tables": {
+    "attributeModifier": {
+      "dice": "2d6",
+      "entries": [
+        {
+          "min": 2,
+          "max": 2,
+          "modifier": -2
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "modifier": -1
+        },
+        {
+          "min": 5,
+          "max": 9,
+          "modifier": 0
+        },
+        {
+          "min": 10,
+          "max": 11,
+          "modifier": 1
+        },
+        {
+          "min": 12,
+          "max": 12,
+          "modifier": 2
+        }
+      ],
+      "page": 9
+    },
+    "weapons": {
+      "dice": "d6",
+      "entries": [
+        {
+          "min": 1,
+          "max": 1,
+          "text": "Adaga"
+        },
+        {
+          "min": 2,
+          "max": 2,
+          "text": "Espada"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "text": "Machado"
+        },
+        {
+          "min": 4,
+          "max": 4,
+          "text": "Lança"
+        },
+        {
+          "min": 5,
+          "max": 5,
+          "text": "Arco + 4d6 flechas"
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "text": "Porrete ou Bastão"
+        }
+      ],
+      "page": 10
+    },
+    "armor": {
+      "dice": "2d6",
+      "entries": [
+        {
+          "min": 2,
+          "max": 4,
+          "text": "Sem proteção",
+          "armorClass": 6
+        },
+        {
+          "min": 5,
+          "max": 9,
+          "text": "Proteção Leve",
+          "armorClass": 7
+        },
+        {
+          "min": 10,
+          "max": 11,
+          "text": "Proteção Relevante",
+          "armorClass": 8
+        },
+        {
+          "min": 12,
+          "max": 12,
+          "text": "Proteção Relevante + Escudo",
+          "armorClass": 9
+        }
+      ],
+      "page": 10
+    },
+    "startingSavingThrow": 9
+  }
+}

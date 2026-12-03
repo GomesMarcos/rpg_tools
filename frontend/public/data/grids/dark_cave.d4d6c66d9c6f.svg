@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="100" height="100" viewBox="0 0 100 100">
+<defs>
+</defs>
+<rect x="0" y="0" width="100" height="100" fill="#1E293B" />
+<path d="M84.64101615137756,30.000000000000004 L84.64101615137756,70.0 L50.0,90.0 L15.35898384862245,70.0 L15.358983848622458,29.999999999999996 L49.99999999999999,10.0 Z" fill="#3D405B" stroke="#14213D" stroke-width="2.5" />
+<circle cx="50.0" cy="50.0" r="8" fill="#8D99AE" fill-opacity="0.85" />
+</svg>

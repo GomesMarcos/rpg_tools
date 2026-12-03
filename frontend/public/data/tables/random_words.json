@@ -1,0 +1,589 @@
+{
+  "formatVersion": 1,
+  "id": "random_words",
+  "meta": {
+    "source": "VrzzN",
+    "page": 3,
+    "title": "Palavras aleatórias",
+    "author": "Wyrdlands"
+  },
+  "tables": {
+    "columnSelector": {
+      "dice": "d6",
+      "entries": [
+        {
+          "min": 1,
+          "max": 2,
+          "text": "1-2"
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "text": "3-4"
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "text": "5-6"
+        }
+      ]
+    },
+    "columns": {
+      "1-2": {
+        "dice": "d66",
+        "entries": [
+          {
+            "min": 11,
+            "max": 11,
+            "text": "Dúvida"
+          },
+          {
+            "min": 12,
+            "max": 12,
+            "text": "Distração"
+          },
+          {
+            "min": 13,
+            "max": 13,
+            "text": "Semente"
+          },
+          {
+            "min": 14,
+            "max": 14,
+            "text": "Água"
+          },
+          {
+            "min": 15,
+            "max": 15,
+            "text": "Poluição"
+          },
+          {
+            "min": 16,
+            "max": 16,
+            "text": "Frio"
+          },
+          {
+            "min": 21,
+            "max": 21,
+            "text": "Quente"
+          },
+          {
+            "min": 22,
+            "max": 22,
+            "text": "Morno"
+          },
+          {
+            "min": 23,
+            "max": 23,
+            "text": "Pedra"
+          },
+          {
+            "min": 24,
+            "max": 24,
+            "text": "Terra"
+          },
+          {
+            "min": 25,
+            "max": 25,
+            "text": "Fogo"
+          },
+          {
+            "min": 26,
+            "max": 26,
+            "text": "Areia"
+          },
+          {
+            "min": 31,
+            "max": 31,
+            "text": "Violência"
+          },
+          {
+            "min": 32,
+            "max": 32,
+            "text": "Viagem"
+          },
+          {
+            "min": 33,
+            "max": 33,
+            "text": "Calmaria"
+          },
+          {
+            "min": 34,
+            "max": 34,
+            "text": "Tempo"
+          },
+          {
+            "min": 35,
+            "max": 35,
+            "text": "Perda"
+          },
+          {
+            "min": 36,
+            "max": 36,
+            "text": "Ganho"
+          },
+          {
+            "min": 41,
+            "max": 41,
+            "text": "Recebido"
+          },
+          {
+            "min": 42,
+            "max": 42,
+            "text": "Oferta"
+          },
+          {
+            "min": 43,
+            "max": 43,
+            "text": "Asqueroso"
+          },
+          {
+            "min": 44,
+            "max": 44,
+            "text": "Sorrateiro"
+          },
+          {
+            "min": 45,
+            "max": 45,
+            "text": "Confuso"
+          },
+          {
+            "min": 46,
+            "max": 46,
+            "text": "Mecanismo"
+          },
+          {
+            "min": 51,
+            "max": 51,
+            "text": "Sombras"
+          },
+          {
+            "min": 52,
+            "max": 52,
+            "text": "Incalculável"
+          },
+          {
+            "min": 53,
+            "max": 53,
+            "text": "Destruído"
+          },
+          {
+            "min": 54,
+            "max": 54,
+            "text": "Amaldiçoado"
+          },
+          {
+            "min": 55,
+            "max": 55,
+            "text": "Magia"
+          },
+          {
+            "min": 56,
+            "max": 56,
+            "text": "Mistério"
+          },
+          {
+            "min": 61,
+            "max": 61,
+            "text": "Ar"
+          },
+          {
+            "min": 62,
+            "max": 62,
+            "text": "Vento"
+          },
+          {
+            "min": 63,
+            "max": 63,
+            "text": "Pequeno"
+          },
+          {
+            "min": 64,
+            "max": 64,
+            "text": "Gigante"
+          },
+          {
+            "min": 65,
+            "max": 65,
+            "text": "Novo"
+          },
+          {
+            "min": 66,
+            "max": 66,
+            "text": "Velho"
+          }
+        ]
+      },
+      "3-4": {
+        "dice": "d66",
+        "entries": [
+          {
+            "min": 11,
+            "max": 11,
+            "text": "Fuga"
+          },
+          {
+            "min": 12,
+            "max": 12,
+            "text": "Moeda"
+          },
+          {
+            "min": 13,
+            "max": 13,
+            "text": "Mordida"
+          },
+          {
+            "min": 14,
+            "max": 14,
+            "text": "Brilho"
+          },
+          {
+            "min": 15,
+            "max": 15,
+            "text": "Metal"
+          },
+          {
+            "min": 16,
+            "max": 16,
+            "text": "Caminho"
+          },
+          {
+            "min": 21,
+            "max": 21,
+            "text": "Corda"
+          },
+          {
+            "min": 22,
+            "max": 22,
+            "text": "Dor"
+          },
+          {
+            "min": 23,
+            "max": 23,
+            "text": "Medo"
+          },
+          {
+            "min": 24,
+            "max": 24,
+            "text": "Pão"
+          },
+          {
+            "min": 25,
+            "max": 25,
+            "text": "Pechincha"
+          },
+          {
+            "min": 26,
+            "max": 26,
+            "text": "Sapato"
+          },
+          {
+            "min": 31,
+            "max": 31,
+            "text": "Jarra"
+          },
+          {
+            "min": 32,
+            "max": 32,
+            "text": "Pano"
+          },
+          {
+            "min": 33,
+            "max": 33,
+            "text": "Casco"
+          },
+          {
+            "min": 34,
+            "max": 34,
+            "text": "Cajado"
+          },
+          {
+            "min": 35,
+            "max": 35,
+            "text": "Símbolo"
+          },
+          {
+            "min": 36,
+            "max": 36,
+            "text": "Encontro"
+          },
+          {
+            "min": 41,
+            "max": 41,
+            "text": "Subterfúgio"
+          },
+          {
+            "min": 42,
+            "max": 42,
+            "text": "Identificado"
+          },
+          {
+            "min": 43,
+            "max": 43,
+            "text": "Elástico"
+          },
+          {
+            "min": 44,
+            "max": 44,
+            "text": "Dualidade"
+          },
+          {
+            "min": 45,
+            "max": 45,
+            "text": "Radiante"
+          },
+          {
+            "min": 46,
+            "max": 46,
+            "text": "Tagarela"
+          },
+          {
+            "min": 51,
+            "max": 51,
+            "text": "Mentira"
+          },
+          {
+            "min": 52,
+            "max": 52,
+            "text": "Verdade"
+          },
+          {
+            "min": 53,
+            "max": 53,
+            "text": "Torrente"
+          },
+          {
+            "min": 54,
+            "max": 54,
+            "text": "Estrela"
+          },
+          {
+            "min": 55,
+            "max": 55,
+            "text": "Ponta"
+          },
+          {
+            "min": 56,
+            "max": 56,
+            "text": "Corte"
+          },
+          {
+            "min": 61,
+            "max": 61,
+            "text": "Peso"
+          },
+          {
+            "min": 62,
+            "max": 62,
+            "text": "Inversão"
+          },
+          {
+            "min": 63,
+            "max": 63,
+            "text": "Inteiro"
+          },
+          {
+            "min": 64,
+            "max": 64,
+            "text": "Quebrado"
+          },
+          {
+            "min": 65,
+            "max": 65,
+            "text": "Feroz"
+          },
+          {
+            "min": 66,
+            "max": 66,
+            "text": "Atração"
+          }
+        ]
+      },
+      "5-6": {
+        "dice": "d66",
+        "entries": [
+          {
+            "min": 11,
+            "max": 11,
+            "text": "Vingar"
+          },
+          {
+            "min": 12,
+            "max": 12,
+            "text": "Indicação"
+          },
+          {
+            "min": 13,
+            "max": 13,
+            "text": "Exaltação"
+          },
+          {
+            "min": 14,
+            "max": 14,
+            "text": "Redução"
+          },
+          {
+            "min": 15,
+            "max": 15,
+            "text": "Maltratado"
+          },
+          {
+            "min": 16,
+            "max": 16,
+            "text": "Cuidado"
+          },
+          {
+            "min": 21,
+            "max": 21,
+            "text": "Excesso"
+          },
+          {
+            "min": 22,
+            "max": 22,
+            "text": "Escassez"
+          },
+          {
+            "min": 23,
+            "max": 23,
+            "text": "Escuro"
+          },
+          {
+            "min": 24,
+            "max": 24,
+            "text": "Claro"
+          },
+          {
+            "min": 25,
+            "max": 25,
+            "text": "Mal"
+          },
+          {
+            "min": 26,
+            "max": 26,
+            "text": "Bom"
+          },
+          {
+            "min": 31,
+            "max": 31,
+            "text": "Liso"
+          },
+          {
+            "min": 32,
+            "max": 32,
+            "text": "Áspero"
+          },
+          {
+            "min": 33,
+            "max": 33,
+            "text": "Vigilante"
+          },
+          {
+            "min": 34,
+            "max": 34,
+            "text": "Nebuloso"
+          },
+          {
+            "min": 35,
+            "max": 35,
+            "text": "Turvo"
+          },
+          {
+            "min": 36,
+            "max": 36,
+            "text": "Fácil"
+          },
+          {
+            "min": 41,
+            "max": 41,
+            "text": "Difícil"
+          },
+          {
+            "min": 42,
+            "max": 42,
+            "text": "Equilíbrio"
+          },
+          {
+            "min": 43,
+            "max": 43,
+            "text": "Barro"
+          },
+          {
+            "min": 44,
+            "max": 44,
+            "text": "Montanha"
+          },
+          {
+            "min": 45,
+            "max": 45,
+            "text": "Neve"
+          },
+          {
+            "min": 46,
+            "max": 46,
+            "text": "Lava"
+          },
+          {
+            "min": 51,
+            "max": 51,
+            "text": "Onda"
+          },
+          {
+            "min": 52,
+            "max": 52,
+            "text": "Certeza"
+          },
+          {
+            "min": 53,
+            "max": 53,
+            "text": "Vida"
+          },
+          {
+            "min": 54,
+            "max": 54,
+            "text": "Morte"
+          },
+          {
+            "min": 55,
+            "max": 55,
+            "text": "Horizonte"
+          },
+          {
+            "min": 56,
+            "max": 56,
+            "text": "Ecos"
+          },
+          {
+            "min": 61,
+            "max": 61,
+            "text": "Raiz"
+          },
+          {
+            "min": 62,
+            "max": 62,
+            "text": "Despertar"
+          },
+          {
+            "min": 63,
+            "max": 63,
+            "text": "Nômade"
+          },
+          {
+            "min": 64,
+            "max": 64,
+            "text": "Véu"
+          },
+          {
+            "min": 65,
+            "max": 65,
+            "text": "Sussurro"
+          },
+          {
+            "min": 66,
+            "max": 66,
+            "text": "Labirinto"
+          }
+        ]
+      }
+    }
+  }
+}
