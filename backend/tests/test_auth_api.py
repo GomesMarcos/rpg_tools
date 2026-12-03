@@ -22,7 +22,12 @@ def test_register_creates_user_and_session():
 def test_register_invalid_payload_is_422():
     c = Client()
     assert post(c, "/api/auth/register", {"username": "x"}).status_code == 422
-    assert post(c, "/api/auth/register", {"username": "bad name!", "password": STRONG}).status_code == 422
+    assert (
+        post(
+            c, "/api/auth/register", {"username": "bad name!", "password": STRONG}
+        ).status_code
+        == 422
+    )
 
 
 def test_register_weak_password_is_422():

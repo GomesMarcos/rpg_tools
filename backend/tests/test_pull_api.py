@@ -2,9 +2,10 @@ from datetime import datetime, timezone
 from uuid import uuid4
 
 import pytest
+from django.test import Client
+
 from accounts.models import Subscription, User
 from campaigns.models import Campaign, Character, JournalEntry, SessionNote
-from django.test import Client
 
 pytestmark = pytest.mark.django_db
 

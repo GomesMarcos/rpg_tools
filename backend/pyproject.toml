@@ -1,0 +1,55 @@
+
+[tool.ruff]
+# Versão mínima do Python
+target-version = "py312"
+
+# Comprimento máximo da linha
+line-length = 88
+
+# Diretórios ignorados
+exclude = [
+    ".git",
+    ".venv",
+    "venv",
+    "__pycache__",
+    "build",
+    "dist",
+    "**/migrations/",
+]
+
+[tool.ruff.lint]
+# Regras habilitadas
+select = [
+    "E",      # Erros do Pycodestyle
+    "F",      # Pyflakes
+    "W",      # Avisos do Pycodestyle
+    "I",      # Ordenação de imports
+    "N",      # Convenções de nomenclatura
+    "UP",     # Modernização de sintaxe Python
+    "B",      # Bugbear
+    "C4",     # Boas práticas de comprehensions
+    "SIM",    # Simplificações
+    "TCH",    # Type checking
+    "PT",     # Boas práticas de pytest
+    "RUF",    # Regras específicas do Ruff
+]
+
+# Regras ignoradas
+ignore = [
+    "E501",   # Comprimento de linha (controlado pelo formatter)
+]
+
+# Permitir correções automáticas
+fixable = ["ALL"]
+unfixable = []
+
+# Permitir imports não utilizados em __init__.py
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401"]
+
+# Configuração do formatter
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+skip-magic-trailing-comma = false

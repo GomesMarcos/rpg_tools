@@ -1,9 +1,10 @@
 from uuid import uuid4
 
 import pytest
+from django.test import Client
+
 from accounts.models import User
 from campaigns.models import Campaign, Character, JournalEntry, SessionNote
-from django.test import Client
 from sync.models import ProcessedOperation
 
 pytestmark = pytest.mark.django_db
@@ -23,7 +24,14 @@ CHAR = {
 }
 
 
-def entry(entity_type, entity_id, payload, base_version=None, op="UPSERT", at="2024-01-01T00:00:00Z"):
+def entry(
+    entity_type,
+    entity_id,
+    payload,
+    base_version=None,
+    op="UPSERT",
+    at="2024-01-01T00:00:00Z",
+):
     return {
         "op_id": str(uuid4()),
         "entity_type": entity_type,
@@ -72,7 +80,10 @@ def test_versioned_upsert_conflict_and_idempotency(client, campaign):
     assert (r["status"], r["server_version"]) == ("APPLIED", 1)
 
     # replay -> ALREADY_PROCESSED, no change
-    assert post(client, campaign.id, [create]).json()["results"][0]["status"] == "ALREADY_PROCESSED"
+    assert (
+        post(client, campaign.id, [create]).json()["results"][0]["status"]
+        == "ALREADY_PROCESSED"
+    )
 
     upd = entry("character", cid, {**CHAR, "hp": 3}, base_version=1)
     r = post(client, campaign.id, [upd]).json()["results"][0]
@@ -98,9 +109,18 @@ def test_campaign_upsert_bumps_version(client, campaign):
 def test_append_only_entities_always_insert(client, campaign):
     n1, n2 = uuid4(), uuid4()
     entries = [
-        entry("session_note", n2, {"text": "same"}, op="APPEND", at="2024-01-02T00:00:00Z"),
-        entry("session_note", n1, {"text": "same"}, op="APPEND", at="2024-01-01T00:00:00Z"),
-        entry("journal_entry", uuid4(), {"entry_type": "ROLL", "payload": {"t": 4}}, op="APPEND"),
+        entry(
+            "session_note", n2, {"text": "same"}, op="APPEND", at="2024-01-02T00:00:00Z"
+        ),
+        entry(
+            "session_note", n1, {"text": "same"}, op="APPEND", at="2024-01-01T00:00:00Z"
+        ),
+        entry(
+            "journal_entry",
+            uuid4(),
+            {"entry_type": "ROLL", "payload": {"t": 4}},
+            op="APPEND",
+        ),
     ]
     results = post(client, campaign.id, entries).json()["results"]
     assert [r["status"] for r in results] == ["APPLIED"] * 3

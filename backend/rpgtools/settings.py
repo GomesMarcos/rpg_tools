@@ -11,6 +11,8 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 DEBUG = config("DJANGO_DEBUG", default=False, cast=bool)
 
 # No hard-coded secret: required in production, a throwaway value is allowed only with DEBUG.
+# $ python -c 'from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())'
+
 SECRET_KEY = config("DJANGO_SECRET_KEY", default="")
 if not SECRET_KEY:
     if DEBUG:

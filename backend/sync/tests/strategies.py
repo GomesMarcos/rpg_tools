@@ -24,9 +24,7 @@ _datetimes = st.datetimes(
     timezones=st.just(UTC),
 )
 _small_int = st.integers(min_value=-1000, max_value=1000)
-_json_scalars = st.one_of(
-    st.none(), st.booleans(), st.integers(-10_000, 10_000), _text
-)
+_json_scalars = st.one_of(st.none(), st.booleans(), st.integers(-10_000, 10_000), _text)
 _json_payload = st.dictionaries(_text, _json_scalars, max_size=5)
 
 JOURNAL_TYPES = ["ORACLE", "ROLL", "EVENT", "NPC", "NOTE"]
