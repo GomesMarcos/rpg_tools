@@ -101,3 +101,19 @@ def test_tables_version_tracks_content(client, settings, tmp_path):
     assert v1["file_count"] == 1 and v1["version"] != empty["version"]
     (tmp_path / "a.json").write_text('{"x":1}')
     assert Client().get("/api/tables/version").json()["version"] != v1["version"]
+
+
+def test_malformed_campaign_id_is_422(client):
+    assert client.get("/api/campaigns/not-a-uuid").status_code == 422
+
+
+def test_registered_user_is_free_with_no_unlocked_packs():
+    c = Client()
+    c.post(
+        "/api/auth/register",
+        {"username": "newbie", "password": "correct-horse-battery-9"},
+        content_type="application/json",
+    )
+    body = c.get("/api/subscription").json()
+    assert body["plan"] == "FREE"
+    assert body["expansion_pack_ids"] == []

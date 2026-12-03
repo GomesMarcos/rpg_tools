@@ -146,3 +146,16 @@ def test_other_users_campaign_is_not_writable(client):
     assert post(client, foreign.id, [c]).json()["results"][0]["status"] == "REJECTED"
     foreign.refresh_from_db()
     assert foreign.name == "F"
+
+
+def test_malformed_envelope_is_422(client):
+    r = client.post(
+        URL, data={"entries": "nope"}, content_type="application/json"
+    )
+    assert r.status_code == 422
+    r = client.post(
+        URL,
+        data={"campaign_id": "not-a-uuid", "entries": []},
+        content_type="application/json",
+    )
+    assert r.status_code == 422
