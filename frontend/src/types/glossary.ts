@@ -1,0 +1,46 @@
+/**
+ * Glossary identifiers (design: "Correspondência de termos de domínio").
+ * Prose uses the Portuguese requirement terms; code uses only these English names.
+ */
+export const GLOSSARY = {
+  App: 'App',
+  ServiceWorker: 'ServiceWorker',
+  LocalStore: 'LocalStore',
+  DiceEngine: 'DiceEngine',
+  Roll: 'Roll',
+  D66: 'D66',
+  Oracle: 'Oracle',
+  answerDice: 'answerDice',
+  eventDice: 'eventDice',
+  OracleEvent: 'OracleEvent',
+  RandomTable: 'RandomTable',
+  Character: 'Character',
+  AttributeModifier: 'AttributeModifier',
+  physical: 'physical',
+  mental: 'mental',
+  savingThrow: 'savingThrow',
+  Check: 'Check',
+  Difficulty: 'Difficulty',
+  Campaign: 'Campaign',
+  HexMap: 'HexMap',
+  Grid: 'Grid',
+  Seed: 'Seed',
+  Journal: 'Journal',
+  SessionNote: 'SessionNote',
+  Ability: 'Ability',
+  CharacterClass: 'CharacterClass',
+  Weapon: 'Weapon',
+  armorClass: 'armorClass',
+  spells: 'spells',
+  OutboxQueue: 'OutboxQueue',
+  OutboxEntry: 'OutboxEntry',
+  opId: 'opId',
+  ProcessedOperation: 'ProcessedOperation',
+  LocalBackup: 'LocalBackup',
+  RemoteApi: 'RemoteApi',
+  Subscription: 'Subscription',
+  Plan: 'Plan',
+  SupporterPack: 'SupporterPack',
+} as const;
+
+export type GlossaryTerm = keyof typeof GLOSSARY;
