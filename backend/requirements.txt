@@ -1,3 +1,10 @@
+Django==6.1.4
+django-ninja==1.8.0
+psycopg[binary]==3.3.9
+drawsvg==2.5.1
 Faker==40.63.0
 ruff==0.17.6
 pytest==9.2.0
+pytest-django==4.14.0
+hypothesis==6.170.27
+python-decouple==3.8
