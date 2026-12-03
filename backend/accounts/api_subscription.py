@@ -2,6 +2,7 @@
 
 from ninja import Router
 from ninja.security import django_auth
+
 from sync.schemas import SubscriptionSchema
 
 from .models import Plan, Subscription

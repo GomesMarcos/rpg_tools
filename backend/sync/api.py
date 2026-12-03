@@ -6,12 +6,13 @@ Design §3.1 (sync/api.py) and §3.3 (Push, Idempotência, Resolução de confli
 from typing import Any
 from uuid import UUID
 
-from campaigns.models import Campaign, Character, JournalEntry, SessionNote
 from django.db import transaction
 from django.utils import timezone
 from ninja import Field, Router, Schema
 from ninja.security import django_auth
 from pydantic import ValidationError
+
+from campaigns.models import Campaign, Character, JournalEntry, SessionNote
 
 from .models import ProcessedOperation
 from .schemas import (

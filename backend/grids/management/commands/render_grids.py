@@ -9,14 +9,14 @@ import hashlib
 import io
 import json
 import os
+from pathlib import Path
 import random
 import sys
 import tempfile
-from pathlib import Path
 
-import drawsvg as dw
 from django.conf import settings
 from django.core.management.base import BaseCommand
+import drawsvg as dw
 
 SIZE = 100
 CENTER = SIZE / 2
@@ -79,7 +79,9 @@ def render_hex_svg(image_test, name: str) -> str:
     d = dw.Drawing(SIZE, SIZE, origin=(0, 0))
     d.append(dw.Rectangle(0, 0, SIZE, SIZE, fill=BACKGROUND))
     vertices = image_test.calcular_vertices_hex(CENTER, CENTER, HEX_RADIUS - 2)
-    d.append(dw.Lines(*vertices, close=True, fill=fill, stroke=border, stroke_width=2.5))
+    d.append(
+        dw.Lines(*vertices, close=True, fill=fill, stroke=border, stroke_width=2.5)
+    )
     if biome:
         image_test.desenhar_icone_bioma(d, CENTER, CENTER, biome, detail)
     else:
@@ -93,7 +95,13 @@ class Command(BaseCommand):
     def add_arguments(self, parser):
         parser.add_argument(
             "--output-dir",
-            default=str(Path(settings.BASE_DIR).parent / "frontend" / "public" / "data" / "grids"),
+            default=str(
+                Path(settings.BASE_DIR).parent
+                / "frontend"
+                / "public"
+                / "data"
+                / "grids"
+            ),
             help="Diretório de saída (padrão: frontend/public/data/grids).",
         )
 
@@ -105,8 +113,14 @@ class Command(BaseCommand):
         image_test = _load_image_test()
 
         ids = [
-            ("terrains", n) for n in sorted(AbstractMapGenerator.EXTERNAL_TERRAIN_MAX_RANGE_IN_KILOMETERS)
-        ] + [("areas", n) for n in sorted(AbstractMapGenerator.INNER_TERRAIN_MAX_RANGE_IN_KILOMETERS)]
+            ("terrains", n)
+            for n in sorted(
+                AbstractMapGenerator.EXTERNAL_TERRAIN_MAX_RANGE_IN_KILOMETERS
+            )
+        ] + [
+            ("areas", n)
+            for n in sorted(AbstractMapGenerator.INNER_TERRAIN_MAX_RANGE_IN_KILOMETERS)
+        ]
 
         manifest: dict[str, dict[str, str]] = {"terrains": {}, "areas": {}}
         for kind, name in ids:

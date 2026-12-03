@@ -17,6 +17,12 @@ exclude = [
     "**/migrations/",
 ]
 
+[tool.ruff.lint.isort]
+force-single-line = false
+combine-as-imports = true
+force-sort-within-sections = true
+known-first-party = []
+
 [tool.ruff.lint]
 # Regras habilitadas
 select = [

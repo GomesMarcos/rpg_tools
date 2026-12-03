@@ -1,5 +1,5 @@
-import pytest
 from django.test import Client
+import pytest
 
 pytestmark = pytest.mark.django_db
 

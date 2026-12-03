@@ -3,8 +3,8 @@ Inspired on Wyrdlands' Solo RPG system called "Classic Roll" rules.
 Check it on https://wyrdlands.itch.io/classic-roll
 """
 
-import random
 from abc import ABC, abstractmethod
+import random
 from types import MappingProxyType
 
 

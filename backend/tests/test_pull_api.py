@@ -1,8 +1,8 @@
 from datetime import datetime, timezone
 from uuid import uuid4
 
-import pytest
 from django.test import Client
+import pytest
 
 from accounts.models import Subscription, User
 from campaigns.models import Campaign, Character, JournalEntry, SessionNote

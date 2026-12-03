@@ -8,6 +8,7 @@ from uuid import UUID
 from django.shortcuts import get_object_or_404
 from ninja import Router
 from ninja.security import django_auth
+
 from sync.schemas import CampaignDetailSchema, CampaignSchema
 
 from .models import Campaign

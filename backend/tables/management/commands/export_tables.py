@@ -11,8 +11,8 @@ from __future__ import annotations
 
 import importlib
 import json
-import tempfile
 from pathlib import Path
+import tempfile
 
 from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
